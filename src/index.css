@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@plugin "./hero.js";
+@source "../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+
+:root,
+.light,
+.default,
+[data-theme="light"],
+[data-theme="default"] {
+  /* Theme Colors (Light Mode) */
+  --primary: oklch(69.50% 0.1415 253.21);
+  --primary-foreground: oklch(15% 0.0283 253.21);
+  --background: oklch(97.02% 0.0096 253.21);
+  --border: oklch(90.00% 0.0096 253.21);
+  --danger: oklch(65.32% 0.2373 25.67);
+  --danger-foreground: oklch(99.11% 0 0);
+  --default: oklch(94.00% 0.0096 253.21);
+  --default-foreground: oklch(21.03% 0.0059 253.21);
+  --field-background: oklch(100.00% 0.0048 253.21);
+  --field-foreground: oklch(21.03% 0.0096 253.21);
+  --field-placeholder: oklch(55.17% 0.0192 253.21);
+  --focus: oklch(69.50% 0.1415 253.21);
+  --foreground: oklch(21.03% 0.0096 253.21);
+  --muted: oklch(55.17% 0.0192 253.21);
+  --overlay: oklch(100.00% 0.0029 253.21);
+  --overlay-foreground: oklch(21.03% 0.0096 253.21);
+  --scrollbar: oklch(87.10% 0.0096 253.21);
+  --segment: oklch(100.00% 0.0096 253.21);
+  --segment-foreground: oklch(21.03% 0.0096 253.21);
+  --separator: oklch(92.00% 0.0096 253.21);
+  --success: oklch(73.29% 0.1972 150.74);
+  --success-foreground: oklch(21.03% 0.0059 150.74);
+  --surface: oklch(100.00% 0.0048 253.21);
+  --surface-foreground: oklch(21.03% 0.0096 253.21);
+  --surface-secondary: oklch(95.24% 0.0077 253.21);
+  --surface-secondary-foreground: oklch(21.03% 0.0096 253.21);
+  --surface-tertiary: oklch(93.73% 0.0077 253.21);
+  --surface-tertiary-foreground: oklch(21.03% 0.0096 253.21);
+  --warning: oklch(78.19% 0.1615 72.26);
+  --warning-foreground: oklch(21.03% 0.0059 72.26);
+
+  /* Border Radius */
+  --radius: 0.25rem;
+  --field-radius: 0.25rem;
+
+  /* Font Family */
+  /* Make sure to load Inter font in your app */
+  --font-sans: var(--font-inter);
+}
+
+.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Theme Colors (Dark Mode) */
+  --primary: oklch(69.50% 0.1415 253.21);
+  --primary-foreground: oklch(15% 0.0283 253.21);
+  --background: oklch(12.00% 0.0096 253.21);
+  --border: oklch(28.00% 0.0096 253.21);
+  --danger: oklch(59.40% 0.2005 24.56);
+  --danger-foreground: oklch(99.11% 0 0);
+  --default: oklch(27.40% 0.0096 253.21);
+  --default-foreground: oklch(99.11% 0 0);
+  --field-background: oklch(21.03% 0.0192 253.21);
+  --field-foreground: oklch(99.11% 0.0096 253.21);
+  --field-placeholder: oklch(70.50% 0.0192 253.21);
+  --focus: oklch(69.50% 0.1415 253.21);
+  --foreground: oklch(99.11% 0.0096 253.21);
+  --muted: oklch(70.50% 0.0192 253.21);
+  --overlay: oklch(21.03% 0.0192 253.21);
+  --overlay-foreground: oklch(99.11% 0.0096 253.21);
+  --scrollbar: oklch(70.50% 0.0096 253.21);
+  --segment: oklch(39.64% 0.0096 253.21);
+  --segment-foreground: oklch(99.11% 0.0096 253.21);
+  --separator: oklch(25.00% 0.0096 253.21);
+  --success: oklch(73.29% 0.1972 150.74);
+  --success-foreground: oklch(21.03% 0.0059 150.74);
+  --surface: oklch(21.03% 0.0192 253.21);
+  --surface-foreground: oklch(99.11% 0.0096 253.21);
+  --surface-secondary: oklch(25.70% 0.0144 253.21);
+  --surface-secondary-foreground: oklch(99.11% 0.0096 253.21);
+  --surface-tertiary: oklch(27.21% 0.0144 253.21);
+  --surface-tertiary-foreground: oklch(99.11% 0.0096 253.21);
+  --warning: oklch(82.03% 0.1415 76.27);
+  --warning-foreground: oklch(21.03% 0.0059 76.27);
+}
